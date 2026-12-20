@@ -1,0 +1,2 @@
+Model,Accuracy,Precision (Churn),Recall (Churn),F1-Score (Churn),Specificity,Balanced Accuracy
+Logistic Regression,0.8055358410220014,0.66,0.5588235294117647,0.6,0.8946859903381642,0.7267547598749644
