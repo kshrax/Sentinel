@@ -343,7 +343,7 @@ AI assistance was used during parts of development for guidance, code debugging,
 
 ## 15. Author
 
-**Norah (Shravani Kadu)**
+**Shravani Kadu**
 
 AI & Data Science Engineering Student
 
